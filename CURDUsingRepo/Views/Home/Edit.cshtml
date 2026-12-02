@@ -1,0 +1,45 @@
+﻿@model Product
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+</head>
+<body>
+    <h2> Edit Product </h2>
+    <form asp-action="Edit" method="Post">
+        <input type="hidden" asp-for="ProductID" />
+        <div>
+            <label asp-for="ProductName"></label>
+            <div>
+                <input asp-for="ProductName" />
+            </div>
+        </div>
+
+        <div>
+            <label asp-for="MfgName"></label>
+            <div>
+                <input asp-for="MfgName" />
+            </div>
+        </div>
+
+        <div>
+            <label asp-for="Price"></label>
+            <div>
+                <input asp-for="Price" />
+            </div>
+        </div>
+
+        <div>
+            <label>Select Category</label>
+            <div>
+                <select asp-for="CategoryID" asp-items="ViewBag.Categories">
+                    <option>Select Category</option>
+                </select>
+            </div>
+        </div>
+        <div>
+            <input type="submit" value="Save" />
+        </div>
+    </form>
+</body>
+</html>
